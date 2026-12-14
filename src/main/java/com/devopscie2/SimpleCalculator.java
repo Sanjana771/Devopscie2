@@ -26,6 +26,7 @@ public class SimpleCalculator {
         int choice = sc.nextInt();
 
         switch (choice) {
+
             case 1:
                 System.out.println("Result: " + (a + b));
                 break;
@@ -52,4 +53,10 @@ public class SimpleCalculator {
 
         sc.close();
     }
+
+    // Deliberate code-quality issue for SonarQube
+    public void createSonarIssue() {
+        int unusedVariable = 100;
+    }
+
 }
