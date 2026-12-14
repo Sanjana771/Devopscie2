@@ -54,9 +54,9 @@ public class SimpleCalculator {
         sc.close();
     }
 
-    // Deliberate code-quality issue for SonarQube
+    // Deliberate issue for SonarQube
     public void createSonarIssue() {
-        int unusedVariable = 100;
+        String message = null;
+        System.out.println(message.length());
     }
-
 }
