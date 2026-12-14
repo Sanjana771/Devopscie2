@@ -58,5 +58,12 @@ public class SimpleCalculator {
     public void createSonarIssue() {
         String message = null;
         System.out.println(message.length());
+            // Deliberate code quality issue for SonarQube
+    public void createSonarIssue() {
+        int number = 10;
+        number = 10;
+        number = 10;
+        System.out.println(number);
+    }
     }
 }
