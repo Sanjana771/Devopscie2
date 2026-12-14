@@ -26,19 +26,15 @@ public class SimpleCalculator {
         int choice = sc.nextInt();
 
         switch (choice) {
-
             case 1:
                 System.out.println("Result: " + (a + b));
                 break;
-
             case 2:
                 System.out.println("Result: " + (a - b));
                 break;
-
             case 3:
                 System.out.println("Result: " + (a * b));
                 break;
-
             case 4:
                 if (b != 0) {
                     System.out.println("Result: " + (a / b));
@@ -46,7 +42,6 @@ public class SimpleCalculator {
                     System.out.println("Cannot divide by zero");
                 }
                 break;
-
             default:
                 System.out.println("Invalid choice");
         }
@@ -54,16 +49,11 @@ public class SimpleCalculator {
         sc.close();
     }
 
-    // Deliberate issue for SonarQube
-    public void createSonarIssue() {
-        String message = null;
-        System.out.println(message.length());
-            // Deliberate code quality issue for SonarQube
+    // Deliberate code quality issue for SonarQube
     public void createSonarIssue() {
         int number = 10;
         number = 10;
         number = 10;
         System.out.println(number);
-    }
     }
 }
